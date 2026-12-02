@@ -1,115 +1,49 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**apzchain/.github** is a ✨ _special_ ✨ repository because its `profile/README.md` (this file) appears on your GitHub profile.
+# 🌟 APZ Ecosystem
 
-Here are some ideas to get you started:
+**اکوسیستم یکپارچه APZ — توکن ERC-20، سرویس امنیتی FastAPI، و زیرساخت استقرار خودکار**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# ⛓️ APZ-CHAIN
+[![CI](https://github.com/USERNAME/apz-ecosystem/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/apz-ecosystem/actions/workflows/ci.yml)
+[![Deploy](https://github.com/USERNAME/apz-ecosystem/actions/workflows/deploy.yml/badge.svg)](https://github.com/USERNAME/apz-ecosystem/actions/workflows/deploy.yml)
+[![codecov](https://codecov.io/gh/USERNAME/apz-ecosystem/branch/main/graph/badge.svg)](https://codecov.io/gh/USERNAME/apz-ecosystem)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Solidity](https://img.shields.io/badge/Solidity-0.8.20-363636?logo=solidity)](https://soliditylang.org/)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Foundry](https://img.shields.io/badge/Built%20with-Foundry-FFDB1C)](https://book.getfoundry.sh/)
 
-**شبکه‌ی عمومی غیرمتمرکز تحت برند Asanpardaz Zagros**
+</div>
 
-## 🚀 چشم‌انداز ما
-ایجاد بستری امن، مقیاس‌پذیر و متن‌باز برای انتشار قراردادهای هوشمند، مدیریت دارایی‌های دیجیتال و حکمرانی جامعه‌محور.
+---
 
-## ✨ ویژگی‌های کلیدی
-- **هسته‌ی BFT PoS** الهام‌گرفته از Tendermint → نهایی‌سازی سریع و کارمزد پایین
-- **ماشین مجازی EVM** پشتیبانی کامل از قراردادهای Solidity (سازگار با اتریوم)
-- **توکن بومی APZ** برای کارمزد، پاداش استیک، رأی‌دهی و دسترسی به امکانات ویژه
-- **کیف‌پول رسمی** وب‌اکستنشن + موبایل + SDK جاوااسکریپت برای توسعه‌دهندگان
-- **ذخیره‌سازی غیرمتمرکز** ارجاع هش در زنجیره به IPFS/Arweave برای فایل‌ها و متادیتا
-- **پشتیبانی هوشمند** موتور مبتنی بر DeepSeek AI برای راهنمایی و عیب‌یابی خودکار
-- **حکمرانی کاربرمحور** رأی‌گیری روی پیشنهادات و تخصیص خزانه
+## 📖 فهرست
 
-APZ-Chain یک زنجیره‌ی بلاک‌چینی مبتنی بر اتریوم مجازی (EVM) با توکن بومی APZ، استیکینگ، حاکمیت، API احراز هویت، ایندکسر و رابط کاربری وب است. هدف اصلی، آموزش آسان و ایجاد یک اکوسیستم غیرمتمرکز برای محتوای آموزشی و تعامل کاربران است.
+- [معرفی](#-معرفی)
+- [ساختار پروژه](#-ساختار-پروژه)
+- [پیش‌نیازها](#-پیشنیازها)
+- [نصب سریع](#-نصب-سریع)
+- [قرارداد هوشمند APZToken](#-قرارداد-هوشمند-apztoken)
+- [سرویس امنیتی](#-سرویس-امنیتی)
+- [اسکریپت‌ها](#-اسکریپتها)
+- [CI/CD](#-cicd)
+- [استقرار روی Sepolia](#-استقرار-روی-sepolia)
+- [گیت‌های امنیتی](#-گیتهای-امنیتی)
+- [توسعه](#-توسعه)
+- [سیاست امنیتی](#-سیاست-امنیتی)
+- [مجوز](#-مجوز)
 
-## 📁 ساختار نهایی پروژه
-apz-chain/
-├── contracts/
-│   ├── APZToken.sol
-│   ├── Staking.sol
-│   ├── Governance.sol
-│   ├── hardhat.config.js
-│   ├── package.json
-│   ├── .echidna.yaml
-│   └── test/
-│       ├── token.test.js
-│       ├── staking.test.js
-│       ├── governance.test.js
-│       ├── edgecases.test.js
-│       ├── fuzz.test.js
-│       ├── fuzz.seeded.test.js
-│       └── FuzzStaking.t.sol
-├── apps/
-│   ├── api/
-│   │   ├── package.json
-│   │   ├── .env.example
-│   │   └── src/
-│   │       ├── server.js
-│   │       └── routes/
-│   │           └── tickets.js
-│   ├── indexer/
-│   │   ├── package.json
-│   │   └── src/index.js
-│   └── web/
-│       ├── package.json
-│       ├── README.md
-│       └── pages/
-│           ├── index.js
-│           ├── api/tracks.js
-│           ├── videos.js
-│           ├── community.js
-│           ├── support.js
-│           └── register.js
-├── docs/
-│   ├── philosophy/easy-learning.md
-│   └── education/
-│       ├── sapnfc.md
-│       ├── models.md
-│       ├── school.md
-│       ├── ticket.md
-│       ├── reddit.md
-│       ├── discord.md
-│       ├── nef.md
-│       └── en/
-│           ├── sapnfc.md
-│           ├── models.md
-│           ├── school.md
-│           ├── ticket.md
-│           ├── reddit.md
-│           ├── discord.md
-│           └── nef.md
-├── scripts/
-│   ├── bootstrap-all.sh
-│   ├── helm-bootstrap.sh
-│   ├── generate-genesis.sh
-│   └── bootstrap-validator.sh
-├── infra/
-│   ├── docker/
-│   │   ├── node.Dockerfile
-│   │   ├── indexer.Dockerfile
-│   │   └── api.Dockerfile
-│   ├── helm/
-│   │   ├── node/
-│   │   ├── indexer/
-│   │   └── api/
-│   └── devnet/docker-compose.yml
-├── systemd/apz-node.service
-├── openapi.yaml
-├── genesis.json
-├── README.md
-├── .gitignore
-└── .github/workflows/
-    ├── contracts-ci.yml
-    ├── fuzz-foundry-echidna.yml
-    ├── ci-ghcr.yml
-    └── ci-dockerhub.yml
+---
+
+## 🌟 معرفی
+
+**APZ Ecosystem** یک پلتفرم یکپارچه برای توکن اقتصادی، سرویس امنیتی، و زیرساخت استقرار خودکار است که با اصول زیر طراحی شده:
+
+| اصل | پیاده‌سازی |
+|---|---|
+| 🔐 **امنیت اول** | Environment protection rules، دروازه‌بان استاتیک، تست‌های فاز و invariant |
+| 🧪 **تست جامع** | ۱۰٬۰۰۰ اجرای فاز در CI، تست‌های امنیتی FastAPI، پوشش Codecov |
+| 🚀 **استقرار کنترل‌شده** | گیت تأیید دستی برای deploy، مسیر خودکار زمان‌بندی‌شده با محیط جداگانه |
+| 📦 **قابل تکرار** | Docker چندمرحله‌ای، Foundry با پروفایل‌های `ci`/`production` |
+| 🔍 **قابل ممیزی** | هر PR توسط `check_workflow_secret_gates.py` اسکن می‌شود |
+
+---
